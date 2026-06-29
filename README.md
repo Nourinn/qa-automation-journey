@@ -1,2 +1,2 @@
 # qa-automation-journey
-My journey from Manual Testing to Automation using Java, Selenium, API testing, and AI.
+My journey from Manual Testing to Automation using JS, TS, Playwright, API testing, and AI.
