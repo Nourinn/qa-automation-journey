@@ -1,0 +1,24 @@
+{
+  "name": "qa-automation-journey",
+  "version": "1.0.0",
+  "description": "My journey from Manual Testing to Automation using JS, TS, Playwright, API testing, and AI.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nourinn/qa-automation-journey.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nourinn/qa-automation-journey/issues"
+  },
+  "homepage": "https://github.com/Nourinn/qa-automation-journey#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
